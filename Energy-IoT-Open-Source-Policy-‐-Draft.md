@@ -87,7 +87,7 @@ HTML which demonstrates step-by-step how to:
 * Submitting the change.
 
 **Continuous Integration = CI + CDelivery + CDeployment**
-How we build the code, test the code, deploy via Terraform, and run on AWS.
+> How we build the code, test the code, deploy via Terraform, and run on AWS.
 Please use a feature branch for any new work.
 GitHub Actions are leveraged to validate code on each pull request prior to merging.
 In addition, all docker containers published for AWS ECR will be periodically scanned for vulnerabilities as well. See also https://github.com/opensbom-generator/spdx-sbom-generator.
