@@ -58,7 +58,10 @@ All unit tests and deployments should be automated via GitHub actions and Infras
 Generate a Software BIll of Material see https://github.com/david-a-wheeler/spdx-tutorial?tab=readme-ov-file
 
 ## Maintainers Work Flows and Methods
-**Process and timelines for PR reviews**: for new code, create a feature branch dev-<feature>.  Submit a pull request(PR). One of the mainteiners will merge the PR when all checks have passed successfully and reviewer comments have been addressed. 
+**Process and timelines for PR reviews**: 
+# For new code, create a feature branch `dev-<feature>`.  
+#Submit a pull request(PR). 
+#One of the maintainers will merge the PR when all checks have passed successfully and reviewer comments have been addressed. 
 
 We reserve the right to use [Gerrit](https://gerrit-review.googlesource.com/Documentation/) as a strategy for code contributions in the future as our community grows. 
 
