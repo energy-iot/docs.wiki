@@ -58,33 +58,9 @@ All unit tests and deployments should be automated via GitHub actions and Infras
 Generate a Software BIll of Material see https://github.com/david-a-wheeler/spdx-tutorial?tab=readme-ov-file
 
 ## Maintainers Work Flows and Methods
-**Process and timelines for PR reviews**: for new code, use Gerrit strategy and follow forked repo workflows for dependencies contributions.
+**Process and timelines for PR reviews**: for new code, create a feature branch dev-<feature>.  Submit a pull request(PR). One of the mainteiners will merge the PR when all checks have passed successfully and reviewer comments have been addressed. 
 
-## Gerrit
-Gerrit is built completely on Git, but it adds another layer of code review before changes are committed to the authoritative master repository. This review is likely to be done by multiple contributors rather than just one powerful maintainer.
-While such a workflow is not exactly new (most projects have multiple reviewers with some structure for who makes the ultimate decisions) the Gerrit architecture is designed to formalize this procedure. 
-This works best when there is one change per commit, rather than a block of them, as it makes it easier to review and modify/reject/accept each one on its own merits. 
-To learn more about Gerrit read its[ Documentation](https://gerrit-review.googlesource.com/Documentation/).
-
-  
-**Gerrit Review Process**
-From the preceding diagram, you can see that Gerrit introduces a reviewing layer that lies between the contributors and the upstream repository.
-* Contributors submit their work (one change per submission is best) to the reviewing layer.
-* Contributors pull the latest upstream changes from the upstream layer.
-* Reviewers are the ones who submit work to the upstream layer.
-
-The reviewers evaluate pending changes and discuss them. According to project governing procedures they can grant approval and submit upstream, or they can reject or request modifications. 
-
-Gerrit also records comments about each pending request and preserves them in a record which can be consulted at any time to provide documentation about why and how modifications were made.
-
-Walk through the example at[ https://gerrit-review.googlesource.com/Documentation/intro-gerrit-walkthrough](https://gerrit-review.googlesource.com/Documentation/intro-gerrit-walkthrough).
-HTML which demonstrates step-by-step how to:
-* Making a change
-* Creating the review
-* Reviewing the change
-* Reworking the change
-* Verifying the change
-* Submitting the change.
+We reserve the right to use [Gerrit](https://gerrit-review.googlesource.com/Documentation/) as a strategy for code contributions in the future as our community grows. 
 
 **Continuous Integration = CI + CDelivery + CDeployment**
 > How we build the code, test the code, deploy via Terraform, and run on AWS.
