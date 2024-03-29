@@ -25,13 +25,13 @@ Contributors should use the git commit -s option, each commit will have a messag
 * We will use Apache 2.0 license when using docker/binaries from non Apache 2.0 OSS to create new turn-key deployments.
 
 ## Training 
-* Certify each contributor on Linux Open Foundation Beginner's Guide to OSS LFD102 and publish the certificate under docs/oss-training-certificates
+* Certify each contributor on [Linux Open Foundation Beginner's Guide to OSS LFD102](https://training.linuxfoundation.org/training/beginners-guide-open-source-software-development/) and publish the certificate under docs/oss-training-certificates
 * Developers - at minimum continue taking Linux Foundation Courses as needed.
 * Security - at minimum continue taking Linux Foundation Courses as needed.  The following course is recommended:[ Securing Projects with OpenSSF Scorecard (LFEL1006)](https://trainingportal.linuxfoundation.org/courses/securing-projects-with-openssf-scorecard-lfel1006)
 
 ## Community participation and outreach
 * Contribution Monitor - [Aidan Barnes](mailto:aidan@axmsoftware.com), [Bello Afeez](mailto:bello.afeez@axmsoftware.com). Each monitor acts as an admin for one or more repositories in the Github energy-iot organization.
-* Outbound Marketing & Communications - [Arila Barnes](mailto:aa@axmsoftware.com), [Mia Maksumova](mailto:mia@axmsoftware.com).  Leverage Github Wiki/Project and AXM Software and Energy IoT websites
+* Outbound Marketing & Communications - [Arila Barnes](mailto:aa@axmsoftware.com), [Robert Carlson](mailto:robertcarlson.iii@gmail.com).  Leverage Github Wiki/Project and Energy IoT Open Source [website](www.eiot.energy)
 * Procurement - handled by the Program Office
 * Legal - handled by the Program Office
 
@@ -44,11 +44,11 @@ Contributors should use the git commit -s option, each commit will have a messag
 
 ## OSS Code Contributions
 
-1. Why does this project exist and why was it started?
+### Why does this project exist and why was it started?
 This project was started as an effort to broaden the adoption of OpenEMS and democratize energy infrastructure for microgrid applications. The project exists and is committed to pioneering the development of cutting-edge Energy IoT solutions whereby it is designed to empower people across diverse sectors, including both the public and private domains and 3rd world countries. The primary goal is to not merely adapt to the ever-changing technology landscape but to actively shape it and provide viable energy solutions for everyone around the globe.
-2. Does it have a collective or singular governance structure? 
-Energy IoT Open Source non-profit governs contributions to this project. Thus the governing body is made up of the non-profit board members acting as a decision body.
-3. What does working code mean?
+### Does it have a collective or singular governance structure? 
+Energy IoT Open Source non-profit governs contributions to this project. Thus the governing body is made up of the non-profit board members acting as a decision body. Current steering committee members are AXM Software LLC and Kaleidoscope Inc.
+### What does working code mean?
 Based on  [best practices ](https://bestpractices.cd.foundation/learn/overview/)identified by the Continuous Delivery Foundation:
 Your code should be locally tested before submitting a pull request.  
 Make a best effort to address any critical and high vulnerabilities prior to submitting a pull request.
