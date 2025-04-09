@@ -1,6 +1,6 @@
 # Getting Started
 
-Review all documents on the [Energy IoT Open Source Wiki](https://github.com/energy-iot/docs/wiki/Energy-IoT-Open-Source-Documentation).
+Review all documents on the [Energy IoT Open Source Wiki](https://github.com/energy-iot/docs/wiki/Energy-IoT-Open-Source--Documentation).
 
 Complete required training.
 
